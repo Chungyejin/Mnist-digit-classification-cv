@@ -66,16 +66,16 @@
 ---
 
 ## 🚀 5. Quick Start (실행 방법)
-# 1. Repository Clone
+### 1. Repository Clone
 git clone [https://github.com/](https://github.com/)<your-username>/digit-recognition-lenet-vs-svm.git
 cd digit-recognition-lenet-vs-svm
 
-# 2. Virtual Environment Setup & Dependencies Installation
+### 2. Virtual Environment Setup & Dependencies Installation
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
-# 3. Run Training & Evaluation Script
+### 3. Run Training & Evaluation Script
 python src/evaluate.py
 
 ## 📜 6. Citation & Acknowledgement
