@@ -65,24 +65,7 @@
 
 ---
 
-## 📂 5. Directory Structure (프로젝트 구조)
-
-```text
-├── data/                  # Data directory (MNIST / Preprocessed)
-├── notebooks/             # Jupyter Notebooks for EDA & Analysis
-│   ├── 01_eda_and_j48_weka.ipynb
-│   ├── 02_svm_baseline_and_aug.ipynb
-│   └── 03_lenet5_architecture_and_eval.ipynb
-├── src/                   # Source code
-│   ├── preprocess.py      # Data loader & Augmentation pipeline
-│   ├── models.py          # LeNet-5 architecture & SVM model builder
-│   └── evaluate.py        # Metrics & Confusion Matrix generator
-├── reports/               # Final Research Reports & Slides
-├── README.md
-└── requirements.txt
-
-```
-## 🚀 6. Quick Start (실행 방법)
+## 🚀 5. Quick Start (실행 방법)
 # 1. Repository Clone
 git clone [https://github.com/](https://github.com/)<your-username>/digit-recognition-lenet-vs-svm.git
 cd digit-recognition-lenet-vs-svm
@@ -95,7 +78,7 @@ pip install -r requirements.txt
 # 3. Run Training & Evaluation Script
 python src/evaluate.py
 
-## 📜 7. Citation & Acknowledgement
+## 📜 6. Citation & Acknowledgement
 Project: PIBIC / CNPq Project - PUCPR (Pontifícia Universidade Católica do Paraná)
 
 Advisor: Prof. Dr. Edson Emilio Scalabrin
