@@ -1,10 +1,6 @@
 # 🔢 AI 기반 숫자 인식 모델 성능 비교 및 데이터 증강 효과 연구
 > **LeNet-5 vs SVM Benchmarking with Data Augmentation Pipeline for Water Meter Digit Recognition**
 
-[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)](https://www.tensorflow.org/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.0+-green.svg)](https://scikit-learn.org/)
-
 ---
 
 ## 📌 1. Project Overview (연구 및 프로젝트 개요)
