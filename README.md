@@ -18,7 +18,7 @@
 
 ## 🛠 2. Tech Stack & Tools (기술 스택)
 
-- **Language**: Python 3.x
+- **Language**: Python
 - **Deep Learning / ML Frameworks**: TensorFlow / Keras, Scikit-Learn
 - **Data Preprocessing & Augmentation**: OpenCV, NumPy, ImageDataGenerator
 - **Visualization**: Matplotlib, Seaborn (Confusion Matrix Plotting)
