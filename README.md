@@ -20,9 +20,8 @@
 
 - **Language**: Python
 - **Deep Learning / ML Frameworks**: TensorFlow / Keras, Scikit-Learn
-- **Data Preprocessing & Augmentation**: OpenCV, NumPy, ImageDataGenerator
 - **Visualization**: Matplotlib, Seaborn (Confusion Matrix Plotting)
-- **Data Exploration Tool**: Weka (초기 Decision Tree / J48 분석)
+- **Data Exploration Tool**: Weka
 
 ---
 
